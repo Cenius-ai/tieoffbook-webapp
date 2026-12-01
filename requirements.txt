@@ -1,0 +1,3 @@
+# TieOffBook runs on the Python standard library alone.
+# There is nothing to install; this file exists so `pip install -r requirements.txt`
+# is a safe, idempotent no-op in any pipeline that expects a manifest.
